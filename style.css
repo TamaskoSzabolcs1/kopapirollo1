@@ -1,0 +1,33 @@
+body{
+    padding-left: 70px;
+    padding-right: 70px;
+}
+#cim{
+    margin: auto;
+    text-align: center;
+    color: chartreuse;
+}
+
+#alcim{
+    margin: auto;
+    text-align: center;
+    color: chartreuse;
+}
+
+img{
+    width: 300px;
+    margin-left: 220px;
+    gap: 20px;
+    box-shadow: 10px 10px 5px lightgray;
+}
+.szoveg{
+    margin: auto;
+    text-align: center;
+    color: chartreuse;
+}
+h1{
+    font-size: 50px;
+}
+h2{
+    font-size: 35px;
+}
