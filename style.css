@@ -1,33 +1,141 @@
-body{
-    padding-left: 70px;
-    padding-right: 70px;
-}
-#cim{
-    margin: auto;
+
+body {
+    padding: 8px;
+    margin: 0;
+    background-color: #f7f7f7;
+    font-family: Arial, sans-serif;
     text-align: center;
-    color: chartreuse;
 }
 
-#alcim{
+.container {
+    max-width: 350px;
+    min-height: 580px;
     margin: auto;
-    text-align: center;
-    color: chartreuse;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 10px 5px 15px lightgreen;
 }
 
-img{
-    width: 300px;
-    margin-left: 220px;
+#cim {
+    text-align: center;
+    color: #12a638;
+    font-size: 30px;
+    margin: 10px 0 18px 0;
+}
+
+#alcim {
+    text-align: center;
+    color: #12a638;
+    font-size: 24px;
+    margin: 18px 0;
+}
+
+label {
+    display: block;
+    color: #12a638;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 230px;
+    border-radius: 8px;
+    border: 2px solid lightgreen;
+    font-size: 16px;
+}
+
+button {
+    margin: 15px;
+    padding: 10px 20px;
+    background-color: #12a638;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+#nemhelyes {
+    color: red;
+    font-size: 16px;
+}
+
+.valasztasok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 20px;
-    box-shadow: 10px 10px 5px lightgray;
+    flex-wrap: nowrap;
 }
-.szoveg{
-    margin: auto;
+
+img {
+    width: 95px;
+    height: 100px;
+    object-fit: contain;
+    cursor: pointer;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.jatekos-valasztas {
+    transition: 0.2s;
+    border: 2px solid transparent;
+}
+
+.jatekos-valasztas:hover {
+    transform: scale(1.05);
+}
+
+.jatekos-valasztas.kivalasztott {
+    border: 2px solid red;
+}
+
+.gep-kep {
+    display: block;
+    margin: 15px auto 25px auto;
+}
+
+.szoveg {
     text-align: center;
-    color: chartreuse;
+    color: #12a638;
 }
-h1{
-    font-size: 50px;
+
+#eredmeny {
+    font-size: 34px;
+    margin-top: 30px;
 }
-h2{
-    font-size: 35px;
+
+.pontok {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    color: #12a638;
+}
+
+.pontok h3 {
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+.pontok p {
+    font-size: 16px;
+    font-weight: bold;
+    color: red;
+    margin: 15px 0;
+}
+#bejelentkezes {
+    display: block;
+}
+
+#jatek {
+    display: none;
 }

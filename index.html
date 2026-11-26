@@ -1,31 +1,86 @@
+
 <!DOCTYPE html>
 <html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Kő, Papír, olló</title>
+    <title>Kő, Papír, Olló</title>
 </head>
 <body>
-    <div>
-    <h1 id="cim">Kő - Papír - Olló</h1>
-    <br>
-    <h2 id="alcim">Válassz!</h2>
-    <img src="img/ko.png" alt="kő">
-    <img src="img/papir.png" alt="papir">
-    <img src="img/ollo.png" alt="Olló">
-    <br>
-    <h2 class="szoveg">Gép választása</h2>
-    <img src="" alt="">
-    <h1 class="szoveg">Eredmény: Te nyertél!</h1>
-    <br>
-    <h3 class="szoveg">Te pontod</h3>
-    <br>
-    <p class="szoveg"></p>
-    <br>
-    <h3 class="szoveg">Gép pontja</h3>
-    <br>
-    <p class="szoveg"></p>
+
+    <form>
+
+        <input type="text" id="nev" placeholder="Felhasználónév">
+
+        <input type="email" id="email" placeholder="E-mail cím">
+
+        <button type="button" onclick="inditas()">Bejelentkezés</button>
+
+        <p id="nemhelyes"></p>
+
+    </form>
+
+    <div class="container">
+
+        <h1 id="cim">Kő - Papír - Olló</h1>
+
+        <div id="jatek">
+
+            <h2 id="alcim">Válassz!</h2>
+
+            <div class="valasztasok">
+
+                <img src="img/ko.png"
+                     alt="Kő"
+                     class="jatekos-valasztas"
+                     data-valasztas="ko"
+                     onclick="jatek('ko')">
+
+                <img src="img/papir.png"
+                     alt="Papír"
+                     class="jatekos-valasztas"
+                     data-valasztas="papir"
+                     onclick="jatek('papir')">
+
+                <img src="img/ollo.png"
+                     alt="Olló"
+                     class="jatekos-valasztas"
+                     data-valasztas="ollo"
+                     onclick="jatek('ollo')">
+
+            </div>
+
+            <h2 class="szoveg">Gép választása</h2>
+
+            <img id="gepValasztasKep"
+                 src="img/ko.png"
+                 alt="A gép választása"
+                 class="gep-kep">
+
+            <h1 id="eredmeny" class="szoveg"></h1>
+
+            <div class="pontok">
+
+                <div>
+                    <h3 id="jatekosNeve">Játékos pontja</h3>
+                    <p id="tePontod">0</p>
+                </div>
+
+                <div>
+                    <h3 class="szoveg">Gép pontja</h3>
+                    <p id="gepPontja">0</p>
+                </div>
+
+            </div>
+
+            <button onclick="ujrakezdes()">Újrakezdés</button>
+
+        </div>
+
     </div>
+
+    <script src="java.js"></script>
+
 </body>
 </html>
