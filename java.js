@@ -9,9 +9,19 @@ function inditas() {
     let email = document.getElementById("email").value;
 
     if (
-        nev.length < 8 ||nev.length > 20 ||email == "" ||nev == "" ||!email.includes("@") ||!email.includes(".")
-    ) {
-        document.getElementById("nemhelyes").textContent = "Nem megfelelő formátum.";
+        nev.length < 8 ||nev.length > 20) 
+    {
+        document.getElementById("nemhelyes").textContent = "A név hossza több mint 20 vagy kevesebb mint 8 karakter";
+        return;
+    }
+    else if(email == "" ||nev == "")
+    {
+        document.getElementById("nemhelyes").textContent = "Üres a név vagy az email";
+        return;
+    }
+    else if(!email.includes("@") ||!email.includes("."))
+    {
+        document.getElementById("nemhelyes").textContent = "Nem megfelelő formátumú az email cím";
         return;
     }
 
