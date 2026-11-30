@@ -11,7 +11,7 @@ function inditas() {
     if (
         nev.length < 8 ||nev.length > 20 ||email == "" ||nev == "" ||!email.includes("@") ||!email.includes(".")
     ) {
-        document.getElementById("nemhelyes").textContent = "Töltsd ki helyesen az adatokat!";
+        document.getElementById("nemhelyes").textContent = "Nem megfelelő formátum.";
         return;
     }
 
