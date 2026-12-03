@@ -145,7 +145,7 @@ img {
 #jatek {
     display: none;
 }
-@media screen and (max-width: 480px) {
+@media (max-width: 480px) {
     body {
         padding: 8px;
     }
