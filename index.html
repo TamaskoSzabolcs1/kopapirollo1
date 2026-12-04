@@ -3,6 +3,7 @@
 <html lang="hu">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Kő, Papír, Olló</title>
 </head>
@@ -10,11 +11,19 @@
 
     <form>
 
+        <h2>Regisztráció / Bejelentkezés</h2>
+
         <input type="text" id="nev" placeholder="Felhasználónév">
 
         <input type="email" id="email" placeholder="E-mail cím">
 
-        <button type="button" onclick="inditas()">Bejelentkezés</button>
+        <button type="button" onclick="regisztracio()">
+            Regisztráció
+        </button>
+
+        <button type="button" onclick="belepes()">
+            Bejelentkezés
+        </button>
 
         <p id="nemhelyes"></p>
 
@@ -29,9 +38,22 @@
             <h2 id="alcim">Válassz!</h2>
 
             <div class="valasztasok">
-            <img src="img/ko.png" data-valasztas="ko" class="jatekos-valasztas" onclick="jatek('ko')">
-            <img src="img/papir.png" data-valasztas="papir" class="jatekos-valasztas" onclick="jatek('papir')">
-            <img src="img/ollo.png" data-valasztas="ollo"class="jatekos-valasztas" onclick="jatek('ollo')">
+
+                <img src="img/ko.png"
+                     data-valasztas="ko"
+                     class="jatekos-valasztas"
+                     onclick="jatek('ko')">
+
+                <img src="img/papir.png"
+                     data-valasztas="papir"
+                     class="jatekos-valasztas"
+                     onclick="jatek('papir')">
+
+                <img src="img/ollo.png"
+                     data-valasztas="ollo"
+                     class="jatekos-valasztas"
+                     onclick="jatek('ollo')">
+
             </div>
 
             <h2 class="szoveg">Gép választása</h2>
@@ -49,14 +71,19 @@
                     <h3 id="jatekosNeve">Játékos pontja</h3>
                     <p id="tePontod">0</p>
                 </div>
+
                 <div>
                     <h3 class="szoveg">Gép pontja</h3>
                     <p id="gepPontja">0</p>
                 </div>
 
             </div>
-
-            <button onclick="ujrakezdes()">Újrakezdés</button>
+            <div>
+                <h3 id="osszpont"></h3>
+            </div>
+            <button type="button" onclick="ujrakezdes()">
+                Újrakezdés
+            </button>
 
         </div>
 

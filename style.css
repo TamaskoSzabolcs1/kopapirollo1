@@ -145,7 +145,22 @@ img {
 #jatek {
     display: none;
 }
+
+form {
+    margin: 20px auto;
+    text-align: center;
+}
+
+form h2 {
+    color: #12a638;
+}
+
+form button {
+    display: inline-block;
+}
+
 @media (max-width: 480px) {
+
     body {
         padding: 8px;
     }
